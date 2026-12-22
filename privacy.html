@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности / Privacy Policy — Cosmic Diner (OrbitCrumb)</title>
+  <style>
+    :root {
+      --bg: #0b0f1e;
+      --card: #131a33;
+      --border: #253059;
+      --text: #eef2ff;
+      --muted: #b4c0e0;
+      --accent: #38e8c6;
+      --link: #ffd43b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover { color: var(--text); }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #07131f;
+      border-color: var(--accent);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--accent);
+    }
+    p, li { color: var(--muted); font-size: 15.5px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--link); }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      .container { padding: 24px 18px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <a class="back" href="./index.html">← OrbitCrumb / Cosmic Diner</a>
+      <div class="lang-switch">
+        <button id="btn-ru" class="lang-btn active" type="button" onclick="setLang('ru')">Русский</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- RUSSIAN VERSION -->
+    <article id="policy-ru">
+      <h1>Политика конфиденциальности</h1>
+      <div class="meta">
+        Приложение: <strong>Cosmic Diner</strong> (<code>com.orbitcrumb.cosmicdiner</code>)<br>
+        Разработчик: <strong>OrbitCrumb</strong> · Дата вступления в силу: 22 декабря 2026 г.
+      </div>
+
+      <p>
+        Настоящая Политика конфиденциальности объясняет, какие данные собираются и обрабатываются при использовании мобильного приложения <strong>Cosmic Diner</strong> (далее — «Приложение»), разработанного <strong>OrbitCrumb</strong> (далее — «Разработчик»). Политика составлена в соответствии с Федеральным законом РФ от 27.07.2006 № 152-ФЗ «О персональных данных» и требованиями магазинов приложений (включая RuStore).
+      </p>
+
+      <h2>1. Какие данные мы собираем</h2>
+      <p>
+        Разработчик <strong>не требует регистрации</strong> и не запрашивает напрямую ваше имя, номер телефона, почтовый адрес или платёжные реквизиты. В Приложении обрабатываются только технические и обезличенные данные:
+      </p>
+      <ul>
+        <li><strong>Игровой прогресс:</strong> сохраняется локально на вашем устройстве (уровни, открытые планеты, настройки звука и языка).</li>
+        <li><strong>Технические и обезличенные данные аналитики:</strong> модель устройства, версия ОС, язык интерфейса, часовой пояс, IP-адрес, рекламный идентификатор устройства (Google Advertising ID / OAID / аналогичный системный идентификатор), обезличенные игровые события (прохождение обучения, открытия уровней, просмотры рекламы) и сведения о сбоях (краш-логи).</li>
+        <li><strong>Данные для показа рекламы:</strong> обезличенные идентификаторы и параметры взаимодействия с рекламными объявлениями, собираемые рекламным SDK.</li>
+      </ul>
+
+      <h2>2. Цели обработки данных</h2>
+      <ul>
+        <li>Обеспечение корректной работы и стабильности Приложения, исправление ошибок.</li>
+        <li>Анализ игрового баланса и улучшение игрового процесса на основе обезличенной статистики.</li>
+        <li>Показ рекламных объявлений (в том числе рекламы за вознаграждение и межстраничной рекламы) и оценка эффективности рекламных кампаний (атрибуция установок).</li>
+      </ul>
+
+      <h2>3. Сторонние сервисы (SDK)</h2>
+      <p>
+        Для показа рекламы и сбора обезличенной статистики в Приложении используются сторонние программные модули (SDK), которые обрабатывают технические данные в соответствии со своими политиками конфиденциальности:
+      </p>
+      <ul>
+        <li>
+          <strong>Рекламная сеть Яндекса (Yandex Mobile Ads SDK / РСЯ)</strong> и входящие в её состав технические компоненты (включая <strong>AppMetrica SDK</strong>) — показ рекламных объявлений и измерение их эффективности.<br>
+          Политика конфиденциальности Яндекса: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">https://yandex.ru/legal/confidential/</a>
+        </li>
+        <li>
+          <strong>MyTracker (ООО «ВК»)</strong> — обезличенная продуктовая аналитика и атрибуция установок (в том числе при продвижении через VK Рекламу и RuStore).<br>
+          Политика конфиденциальности MyTracker / VK: <a href="https://tracker.my.com/legal/privacy" target="_blank" rel="noopener">https://tracker.my.com/legal/privacy</a>
+        </li>
+      </ul>
+
+      <h2>4. Передача и хранение данных</h2>
+      <p>
+        Разработчик не продаёт персональные данные пользователей третьим лицам. Обезличенные технические данные передаются исключительно указанным выше аналитическим и рекламным партнёрам по защищённым каналам связи (HTTPS/TLS). Игровой прогресс хранится локально на вашем устройстве и удаляется при удалении Приложения или очистке его данных в настройках устройства.
+      </p>
+
+      <h2>5. Конфиденциальность детей</h2>
+      <p>
+        Приложение предназначено для широкой аудитории и не осуществляет умышленный сбор персональных данных детей младше 13 лет (или иного возраста, установленного применимым законодательством). Если вы являетесь родителем или законным представителем и считаете, что данные ребёнка были переданы без согласия, свяжитесь с нами по указанному ниже адресу электронной почты.
+      </p>
+
+      <h2>6. Права пользователя и управление рекламой</h2>
+      <ul>
+        <li>Вы можете сбросить или ограничить использование рекламного идентификатора в настройках вашего Android-устройства (<em>Настройки → Google → Реклама</em> или аналогичный раздел конфиденциальности).</li>
+        <li>Вы можете в любой момент прекратить сбор данных, удалив Приложение с устройства.</li>
+        <li>Вы имеете право запросить информацию об обработке данных, их уточнение или удаление, обратившись к Разработчику.</li>
+      </ul>
+
+      <h2>7. Изменения в Политике конфиденциальности</h2>
+      <p>
+        Разработчик может периодически обновлять настоящую Политику. Актуальная версия всегда доступна на этой странице с указанием даты вступления в силу.
+      </p>
+
+      <h2>8. Контакты</h2>
+      <p>
+        По всем вопросам, связанным с конфиденциальностью и обработкой данных, обращайтесь в студию <strong>OrbitCrumb</strong>:<br>
+        E-mail: <a href="mailto:diman1904.r@mail.ru">diman1904.r@mail.ru</a>
+      </p>
+    </article>
+
+    <!-- ENGLISH VERSION -->
+    <article id="policy-en" class="hidden" lang="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        Application: <strong>Cosmic Diner</strong> (<code>com.orbitcrumb.cosmicdiner</code>)<br>
+        Developer: <strong>OrbitCrumb</strong> · Effective date: December 22, 2026
+      </div>
+
+      <p>
+        This Privacy Policy explains what information is collected and processed when you use the mobile game <strong>Cosmic Diner</strong> (the "App"), developed by <strong>OrbitCrumb</strong> ("Developer", "we").
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        The App <strong>does not require account registration</strong> and does not directly ask for your name, phone number, physical address, or payment details. Only technical and anonymized data is processed:
+      </p>
+      <ul>
+        <li><strong>Game progress:</strong> stored locally on your device (levels, unlocked planets, audio and language preferences).</li>
+        <li><strong>Anonymized analytics & technical data:</strong> device model, OS version, interface language, time zone, IP address, resettable advertising ID (Google Advertising ID / OAID), anonymized in-game events (tutorial progress, upgrades, ad views), and crash diagnostics.</li>
+        <li><strong>Advertising data:</strong> anonymized identifiers and ad interaction data collected by our advertising SDK to serve and measure ads.</li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To ensure stable App performance and fix bugs.</li>
+        <li>To analyze gameplay balance and improve the player experience using aggregated, anonymized statistics.</li>
+        <li>To display in-app advertisements (rewarded and interstitial ads) and measure install attribution.</li>
+      </ul>
+
+      <h2>3. Third-Party Services (SDKs)</h2>
+      <p>
+        The App integrates third-party SDKs that process technical data according to their own privacy policies:
+      </p>
+      <ul>
+        <li>
+          <strong>Yandex Mobile Ads SDK (Yandex Advertising Network)</strong> and bundled technical components (including <strong>AppMetrica SDK</strong>) — ad serving and ad performance measurement.<br>
+          Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">https://yandex.com/legal/confidential/</a>
+        </li>
+        <li>
+          <strong>MyTracker (VK)</strong> — anonymized product analytics and install attribution.<br>
+          Privacy Policy: <a href="https://tracker.my.com/legal/privacy" target="_blank" rel="noopener">https://tracker.my.com/legal/privacy</a>
+        </li>
+      </ul>
+
+      <h2>4. Data Sharing and Retention</h2>
+      <p>
+        We do not sell personal data. Anonymized technical data is transmitted only to the analytics and advertising partners listed above over encrypted connections (HTTPS/TLS). Local game progress is stored on your device and removed when you uninstall the App or clear its storage.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The App does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe such data has been collected, please contact us so we can address it promptly.
+      </p>
+
+      <h2>6. Your Choices and Rights</h2>
+      <ul>
+        <li>You can reset or opt out of personalized advertising in your device's system settings.</li>
+        <li>You can stop all data collection by uninstalling the App.</li>
+        <li>You may contact us to request access to or deletion of any applicable data.</li>
+      </ul>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. The latest version will always be available on this page with the updated effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact <strong>OrbitCrumb</strong>:<br>
+        Email: <a href="mailto:diman1904.r@mail.ru">diman1904.r@mail.ru</a>
+      </p>
+    </article>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.getElementById('policy-ru').classList.toggle('hidden', isEn);
+      document.getElementById('policy-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-ru').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'ru';
+    }
+    if (window.location.hash === '#en') setLang('en');
+  </script>
+</body>
+</html>
